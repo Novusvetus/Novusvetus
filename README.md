@@ -51,7 +51,6 @@ _Nobody sponsors me. I am poor..._
 
 #### 👯 Check out some of my recent followers
 
-- [bahattinyunus](https://github.com/bahattinyunus)
 - [peterruler](https://github.com/peterruler)
 - [Lucky-Lodhi2004](https://github.com/Lucky-Lodhi2004)
 - [HuckleR2003](https://github.com/HuckleR2003)
@@ -61,6 +60,7 @@ _Nobody sponsors me. I am poor..._
 - [carlesloriente](https://github.com/carlesloriente)
 - [foyezkafi](https://github.com/foyezkafi)
 - [minaa66](https://github.com/minaa66)
+- [ChungusLord123](https://github.com/ChungusLord123)
 
 #### 🎢 Stats
 

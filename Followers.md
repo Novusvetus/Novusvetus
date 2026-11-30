@@ -1,5 +1,4 @@
 
-- [bahattinyunus](https://github.com/bahattinyunus)
 - [peterruler](https://github.com/peterruler)
 - [Lucky-Lodhi2004](https://github.com/Lucky-Lodhi2004)
 - [HuckleR2003](https://github.com/HuckleR2003)
@@ -99,3 +98,4 @@
 - [AnitaSobhanian](https://github.com/AnitaSobhanian)
 - [LinuxPath](https://github.com/LinuxPath)
 - [KCblama19](https://github.com/KCblama19)
+- [ezadin2](https://github.com/ezadin2)
