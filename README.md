@@ -11,13 +11,13 @@ Hello, I'm Marcel Rudolf (Novusvetus), a (web) developer from Bückeburg in Germ
 
 #### 💻 Check out what I'm currently working on
 
-- [Novusvetus/hass-mychore](https://github.com/Novusvetus/hass-mychore)
+- [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores)
 - [FashionRetail/.github](https://github.com/FashionRetail/.github)
 - [OpenPolitik-de/data](https://github.com/OpenPolitik-de/data)
 
 #### 🐣 My latest projects
 
-- [Novusvetus/hass-mychore](https://github.com/Novusvetus/hass-mychore)
+- [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores)
 - [Novusvetus/Die-PARTEI-Links](https://github.com/Novusvetus/Die-PARTEI-Links) - A collection of links to the German party Die PARTEI
 - [Novusvetus/GedcomParser](https://github.com/Novusvetus/GedcomParser) - (WIP) A little helper to parse Gedcom files.
 - [Novusvetus/action-phpinsights](https://github.com/Novusvetus/action-phpinsights) - GitHub phpinsights action. This workflow check the PHP files for the wanted coding standards and security issues.
@@ -34,6 +34,7 @@ _Really? Nothing?_
 
 #### 🛠 Latest Pull Requests I published
 
+- [Initialize My chores integration metadata](https://github.com/Novusvetus/hass-my_chores/pull/1) on [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores)
 - [chore: update git-auto-commit-action to v7.2.1 and bump vite version to 8.3.8](https://github.com/Novusvetus/clean-workflow-runs/pull/8) on [Novusvetus/clean-workflow-runs](https://github.com/Novusvetus/clean-workflow-runs)
 - [Filters debugged](https://github.com/Novusvetus/clean-workflow-runs/pull/3) on [Novusvetus/clean-workflow-runs](https://github.com/Novusvetus/clean-workflow-runs)
 - [Instructions for AI Agents added.](https://github.com/Novusvetus/clean-workflow-runs/pull/2) on [Novusvetus/clean-workflow-runs](https://github.com/Novusvetus/clean-workflow-runs)
@@ -43,7 +44,6 @@ _Really? Nothing?_
 - [Updates 2025-02-05](https://github.com/Novusvetus/IntelliJStatsPlugin/pull/5) on [Novusvetus/IntelliJStatsPlugin](https://github.com/Novusvetus/IntelliJStatsPlugin)
 - [Updates 2024-01-15](https://github.com/Novusvetus/action-php_codesniffer/pull/779) on [Novusvetus/action-php_codesniffer](https://github.com/Novusvetus/action-php_codesniffer)
 - [Updates 2024-01-14](https://github.com/Novusvetus/action-php_codesniffer/pull/777) on [Novusvetus/action-php_codesniffer](https://github.com/Novusvetus/action-php_codesniffer)
-- [Updates 2024-01-13](https://github.com/Novusvetus/action-php_codesniffer/pull/776) on [Novusvetus/action-php_codesniffer](https://github.com/Novusvetus/action-php_codesniffer)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
