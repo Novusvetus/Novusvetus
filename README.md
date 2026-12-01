@@ -11,13 +11,13 @@ Hello, I'm Marcel Rudolf (Novusvetus), a (web) developer from Bückeburg in Germ
 
 #### 💻 Check out what I'm currently working on
 
-- [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores)
+- [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores) - Manage and organize recurring household chores directly in Home Assistant. Keep track of everyday tasks and never lose sight of what needs to be done.
 - [FashionRetail/.github](https://github.com/FashionRetail/.github)
 - [OpenPolitik-de/data](https://github.com/OpenPolitik-de/data)
 
 #### 🐣 My latest projects
 
-- [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores)
+- [Novusvetus/hass-my_chores](https://github.com/Novusvetus/hass-my_chores) - Manage and organize recurring household chores directly in Home Assistant. Keep track of everyday tasks and never lose sight of what needs to be done.
 - [Novusvetus/Die-PARTEI-Links](https://github.com/Novusvetus/Die-PARTEI-Links) - A collection of links to the German party Die PARTEI
 - [Novusvetus/GedcomParser](https://github.com/Novusvetus/GedcomParser) - (WIP) A little helper to parse Gedcom files.
 - [Novusvetus/action-phpinsights](https://github.com/Novusvetus/action-phpinsights) - GitHub phpinsights action. This workflow check the PHP files for the wanted coding standards and security issues.
